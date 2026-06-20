@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "circlepact-api"
+version = "1.0.0"
+description = "CirclePact - A social execution network API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "CirclePact Team"}
+]
+keywords = ["social", "execution", "pacts", "reputation", "verification"]
